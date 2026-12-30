@@ -1,0 +1,16 @@
+canteen.db
+__pycache__/
+.pytest_cache/
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
